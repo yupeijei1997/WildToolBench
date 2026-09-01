@@ -1,3 +1,5 @@
 .idea/*
 wild-tool-bench/.env
 multi-agent-framework/.env
+.codex_review/*
+outputs/*
